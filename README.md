@@ -127,5 +127,4 @@ tech-churn-ml-system/
 
 ## Notes
 
-Developed as part of the BITS Pilani WILP ML Model Engineering course assignment.
 Dataset used: IBM Telco Customer Churn (publicly available).
